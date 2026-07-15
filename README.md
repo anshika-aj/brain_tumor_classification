@@ -30,19 +30,40 @@ Python · TensorFlow/Keras · NumPy · OpenCV · Matplotlib · Seaborn · scikit
 
 1. Clone this repo:
    ```bash
-   git clone https://github.com/<your-username>/brain-tumor-classification.git
-   cd brain-tumor-classification
+   git clone https://github.com/<your-username>/brain_tumor_classification.git
+   cd brain_tumor_classification
    ```
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 3. Download the dataset from the Kaggle link above and place it locally (see the "Dataset Setup" note inside the notebook for the exact folder structure expected).
-4. Open `brain-tumor-classification.ipynb` in Jupyter or upload it to Kaggle/Colab and run all cells.
+4. Open `brain_tumor_classification.ipynb` in Jupyter Notebook, JupyterLab, or upload it to Google Colab/Kaggle and run all cells.
 
 ## Results
 
-*(Fill this in after you rerun the notebook with the corrected validation split — add your final test accuracy and a screenshot of the confusion matrix here.)*
+- Final Test Accuracy: **0.7506%**
+- Validation Accuracy: **0.8509%**
+
+
+- Successfully classified MRI images into four categories:
+  - Glioma
+  - Meningioma
+  - Pituitary Tumor
+  - No Tumor
+
+The confusion matrix and training curves are shown below.
+## Confusion Matrix
+
+![Confusion Matrix](Result_Images/confusion_matrix.png)
+
+## Accuracy Curve
+
+![Accuracy Curve](Result_Images/accuracy_curve.png)
+
+## Loss Curve
+
+![Loss Curve](Result_Images/loss_curve.png)
 
 ## Notes
 
