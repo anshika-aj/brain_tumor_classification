@@ -1,0 +1,22 @@
+# Model artifacts
+*.keras
+*.h5
+*.hdf5
+
+# Dataset (too large for GitHub, download separately)
+/kaggle/
+data/
+Training/
+Testing/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
